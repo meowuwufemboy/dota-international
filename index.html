@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The International - Регистрация команды</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <div class="form-container">
+        <div class="form-header">
+            <h2>The International</h2>
+            <p>Регистрация технического штаба команды</p>
+        </div>
+        <form id="teamForm">
+            <div class="form-group">
+                <label for="repoLink">Ссылка на репозиторий команды:</label>
+                <input type="text" id="repoLink" autocomplete="off">
+                <div id="repoHint" class="hint"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="captainRole">Роль капитана:</label>
+                <select id="captainRole">
+                    <option value="developer">Разработчик (Developer)</option>
+                    <option value="designer">Дизайнер (Designer)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="secretKey">Секретный ключ команды (Пароль):</label>
+                <input type="password" id="secretKey">
+                <div id="keyHint" class="hint"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="techStack">Навыки и стек технологий:</label>
+                <input type="text" id="techStack" autocomplete="off">
+                <div id="techHint" class="hint"></div>
+            </div>
+
+            <button type="submit" id="submitBtn" disabled>Отправить заявку</button>
+        </form>
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>

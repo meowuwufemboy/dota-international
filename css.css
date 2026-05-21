@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #0b0c0e;
+    color: #e1e1e1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.form-container {
+    background: #1c1e22;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #2d3138;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-header h2 {
+    color: #ff4444;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-header p {
+    margin: 0;
+    font-size: 13px;
+    color: #888888;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #b0b5bc;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    background-color: #252830;
+    border: 1px solid #383e4b;
+    border-radius: 4px;
+    color: #ffffff;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #ff4444;
+}
+
+.hint {
+    font-size: 12px;
+    margin-top: 6px;
+    min-height: 16px;
+    font-weight: 500;
+}
+
+.error-text {
+    color: #ff4d4d;
+}
+
+.success-text {
+    color: #2ecc71;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff4444;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #cc2a2a;
+}
+
+button:disabled {
+    background-color: #2d3138;
+    color: #555555;
+    cursor: not-allowed;
+}
